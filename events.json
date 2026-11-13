@@ -853,6 +853,20 @@
   "confidence": "confirmed"
  },
  {
+  "title": "Pygmalion & Raphaël Pichon – Buxtehude: Membra Jesu Nostri",
+  "start": "2026-11-27",
+  "end": "2026-11-27",
+  "genres": [
+   "favorieten",
+   "klassiek"
+  ],
+  "city": "Amsterdam",
+  "venue": "Muziekgebouw aan 't IJ, Grote Zaal",
+  "url": "https://www.muziekgebouw.nl/en/agenda/buxtehude-s-membra-jesu-nostri-h19s",
+  "description": "Pygmalion onder Raphaël Pichon speelt Buxtehudes Membra Jesu Nostri, 20:15.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Popronde Eindfeest 2026",
   "start": "2026-11-28",
   "end": "2026-11-28",
@@ -864,6 +878,20 @@
   "venue": "Melkweg",
   "url": "https://www.festivalinfo.nl/festival/36244/Popronde-Eindfeest/2026/",
   "description": "Afsluitend feest van de reizende Popronde met een reeks opkomende Nederlandse acts in de Melkweg.",
+  "confidence": "confirmed"
+ },
+ {
+  "title": "Pygmalion & Raphaël Pichon – Buxtehude: Membra Jesu Nostri",
+  "start": "2026-11-29",
+  "end": "2026-11-29",
+  "genres": [
+   "favorieten",
+   "klassiek"
+  ],
+  "city": "Utrecht",
+  "venue": "TivoliVredenburg",
+  "url": "https://ensemblepygmalion.com/en/agenda",
+  "description": "Pygmalion onder Raphaël Pichon speelt Buxtehudes Membra Jesu Nostri, 20:15.",
   "confidence": "confirmed"
  },
  {
@@ -950,7 +978,7 @@
   "start": "2026-12-10",
   "end": "2026-12-11",
   "genres": [
-   "pianisten",
+   "favorieten",
    "klassiek"
   ],
   "city": "Rotterdam",
@@ -1422,6 +1450,20 @@
   "venue": "De Doelen en zeven andere locaties in Rotterdam",
   "url": "https://rotterdam.headliner.nl/item/het-nieuw-stadsfestival-voices-rotterdam-laat-van-je-horen-dagblad010-6874",
   "description": "Eerste editie van het nieuwe stadsfestival van De Doelen rond de vraag 'wat verbindt ons?', met ruim 80 activiteiten en zo'n 400 artiesten en sprekers over twee weekenden (26-28 feb en 5-7 mrt).",
+  "confidence": "confirmed"
+ },
+ {
+  "title": "Pygmalion & Raphaël Pichon – Vertigo, imaginaire vespers",
+  "start": "2027-02-27",
+  "end": "2027-02-27",
+  "genres": [
+   "favorieten",
+   "klassiek"
+  ],
+  "city": "Amsterdam",
+  "venue": "Het Concertgebouw, Grote Zaal",
+  "url": "https://bachtrack.com/22/291/view/446227",
+  "description": "Pygmalion onder Raphaël Pichon met een denkbeeldige vespers (o.a. Praetorius, Monteverdi, Schütz, Gabrieli), matinee 14:15.",
   "confidence": "confirmed"
  },
  {
@@ -2276,7 +2318,7 @@
   "start": "2027-06-02",
   "end": "2027-06-02",
   "genres": [
-   "pianisten",
+   "favorieten",
    "klassiek"
   ],
   "city": "Rotterdam",
@@ -2349,7 +2391,7 @@
   "start": "2027-06-06",
   "end": "2027-06-06",
   "genres": [
-   "pianisten",
+   "favorieten",
    "klassiek"
   ],
   "city": "Amsterdam",
@@ -2363,7 +2405,7 @@
   "start": "2027-06-08",
   "end": "2027-06-08",
   "genres": [
-   "pianisten",
+   "favorieten",
    "klassiek"
   ],
   "city": "Amsterdam",

@@ -6,7 +6,7 @@ from pathlib import Path
 
 GENRES = {
     "klassiek": "Klassieke muziek", "pop": "Popmuziek", "theater": "Theater & musical", "dans": "Dans",
-    "opera": "Opera", "expositie": "Museumexposities", "festival": "Festivals", "film": "Film", "pianisten": "Pianisten",
+    "opera": "Opera", "expositie": "Museumexposities", "festival": "Festivals", "film": "Film", "favorieten": "Favoriete klassieke artiesten",
 }
 # Stadsfilter: alleen de stad zelf, geen omgeving
 STEDEN = {
@@ -92,6 +92,8 @@ def main(src, out):
         sub = [e for e in evs if g in e["genres"]]
         (out / f"{g}.ics").write_text(calendar(f"Cultuurkalender – {label}", sub, stamp), newline="")
         print(g, len(sub))
+        if g == "favorieten":  # oude naam, zodat bestaande abonnementen blijven werken
+            (out / "pianisten.ics").write_text(calendar(f"Cultuurkalender – {label}", sub, stamp), newline="")
     for k, (naam, _) in STEDEN.items():
         inst = [e for e in evs if k in steden(e)]
         (out / f"cultuur-{k}.ics").write_text(calendar(f"Cultuurkalender – {naam}", inst, stamp), newline="")

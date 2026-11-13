@@ -3,13 +3,41 @@ VERSION:2.0
 PRODID:-//Cultuurkalender//NL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Cultuurkalender – Pianisten
+X-WR-CALNAME:Cultuurkalender – Favoriete klassieke artiesten
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a0b569812b1a5f72@cultuurkalender
+DTSTAMP:20261113T064853Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Pygmalion & Raphaël Pichon – Buxtehude: Membra Jesu Nostri
+DESCRIPTION:Pygmalion onder Raphaël Pichon speelt Buxtehudes Membra Jesu 
+ Nostri\, 20:15.\nhttps://www.muziekgebouw.nl/en/agenda/buxtehude-s-membra-
+ jesu-nostri-h19s
+LOCATION:Muziekgebouw aan 't IJ\, Grote Zaal\, Amsterdam
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
+TRANSP:TRANSPARENT
+URL:https://www.muziekgebouw.nl/en/agenda/buxtehude-s-membra-jesu-nostri-h
+ 19s
+END:VEVENT
+BEGIN:VEVENT
+UID:06b8390b03089f7c@cultuurkalender
+DTSTAMP:20261113T064853Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Pygmalion & Raphaël Pichon – Buxtehude: Membra Jesu Nostri
+DESCRIPTION:Pygmalion onder Raphaël Pichon speelt Buxtehudes Membra Jesu 
+ Nostri\, 20:15.\nhttps://ensemblepygmalion.com/en/agenda
+LOCATION:TivoliVredenburg\, Utrecht
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
+TRANSP:TRANSPARENT
+URL:https://ensemblepygmalion.com/en/agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:88aa98a1482ec80e@cultuurkalender
-DTSTAMP:20261103T095005Z
+DTSTAMP:20261113T064853Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:Martha Argerich – Beethoven 1 met Rotterdams Philharmonisch
@@ -19,14 +47,28 @@ DESCRIPTION:Martha Argerich speelt Beethovens Eerste pianoconcert met het
  2026.\nhttps://www.rotterdamsphilharmonisch.nl/en/agenda/beethoven-met-mar
  tha-argerich
 LOCATION:De Doelen\, Grote Zaal\, Rotterdam
-CATEGORIES:Pianisten,Klassieke muziek
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
 TRANSP:TRANSPARENT
 URL:https://www.rotterdamsphilharmonisch.nl/en/agenda/beethoven-met-martha
  -argerich
 END:VEVENT
 BEGIN:VEVENT
+UID:620e018882f36659@cultuurkalender
+DTSTAMP:20261113T064853Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Pygmalion & Raphaël Pichon – Vertigo\, imaginaire vespers
+DESCRIPTION:Pygmalion onder Raphaël Pichon met een denkbeeldige vespers (
+ o.a. Praetorius\, Monteverdi\, Schütz\, Gabrieli)\, matinee 14:15.\nhttps
+ ://bachtrack.com/22/291/view/446227
+LOCATION:Het Concertgebouw\, Grote Zaal\, Amsterdam
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
+TRANSP:TRANSPARENT
+URL:https://bachtrack.com/22/291/view/446227
+END:VEVENT
+BEGIN:VEVENT
 UID:23fae5aa330e2158@cultuurkalender
-DTSTAMP:20261103T095005Z
+DTSTAMP:20261113T064853Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Grigory Sokolov – recital (datum o.v.)
@@ -36,14 +78,14 @@ DESCRIPTION:Pianorecital van Grigory Sokolov in De Doelen\; datum alleen o
  ttps://events.musicofourdesire.com/event/quci-grigori-sokolov-concert-rott
  erdam-netherlands
 LOCATION:De Doelen\, Rotterdam
-CATEGORIES:Pianisten,Klassieke muziek
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
 TRANSP:TRANSPARENT
 URL:https://events.musicofourdesire.com/event/quci-grigori-sokolov-concert
  -rotterdam-netherlands
 END:VEVENT
 BEGIN:VEVENT
 UID:404c881b6b0612fc@cultuurkalender
-DTSTAMP:20261103T095005Z
+DTSTAMP:20261113T064853Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Grigory Sokolov – recital (Pianistenserie)
@@ -51,13 +93,13 @@ DESCRIPTION:Solorecital van Grigory Sokolov in de Pianistenserie van het C
  oncertgebouw (20:15)\; programma wordt later bekendgemaakt.\nhttps://bacht
  rack.com/22/291/view/439499
 LOCATION:Het Concertgebouw\, Grote Zaal\, Amsterdam
-CATEGORIES:Pianisten,Klassieke muziek
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
 TRANSP:TRANSPARENT
 URL:https://bachtrack.com/22/291/view/439499
 END:VEVENT
 BEGIN:VEVENT
 UID:5cdd431facfa5b88@cultuurkalender
-DTSTAMP:20261103T095005Z
+DTSTAMP:20261113T064853Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Yuja Wang – Brahms pianoconcerten 1 & 2 met Mahler Chamber Orche
@@ -67,7 +109,7 @@ DESCRIPTION:Yuja Wang speelt en leidt vanaf de vleugel beide pianoconcerte
  tgebouw.nl/en/concerts/39937297-yuja-wang-performs-brahms-piano-concertos-
  nos.-1-and-2
 LOCATION:Het Concertgebouw\, Grote Zaal\, Amsterdam
-CATEGORIES:Pianisten,Klassieke muziek
+CATEGORIES:Favoriete klassieke artiesten,Klassieke muziek
 TRANSP:TRANSPARENT
 URL:https://www.concertgebouw.nl/en/concerts/39937297-yuja-wang-performs-b
  rahms-piano-concertos-nos.-1-and-2
