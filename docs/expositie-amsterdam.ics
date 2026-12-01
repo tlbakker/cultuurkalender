@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:12dc2e3c4cb7e75b-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:▶ Start: Rijksmuseum: WORN – gekoesterde kleding
@@ -25,7 +25,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-present
 END:VEVENT
 BEGIN:VEVENT
 UID:12dc2e3c4cb7e75b-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:■ Laatste dag: Rijksmuseum: WORN – gekoesterde kleding
@@ -41,7 +41,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-present
 END:VEVENT
 BEGIN:VEVENT
 UID:87245f18f37e7f5f-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:▶ Start: De Nieuwe Kerk: World Press Photo Exhibition 2026
@@ -55,7 +55,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:87245f18f37e7f5f-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:■ Laatste dag: De Nieuwe Kerk: World Press Photo Exhibition 2026
@@ -69,7 +69,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:816d83ff212afb48-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:▶ Start: De Nieuwe Kerk: Queer Amsterdam\, de roze stad
@@ -83,7 +83,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:816d83ff212afb48-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:■ Laatste dag: De Nieuwe Kerk: Queer Amsterdam\, de roze stad
@@ -97,7 +97,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:c012b2759b05d043-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:▶ Start: Stedelijk Museum: Yayoi Kusama
@@ -111,7 +111,7 @@ URL:https://stedelijk.nl/en/exhibitions/yayoi-kusama-en
 END:VEVENT
 BEGIN:VEVENT
 UID:c012b2759b05d043-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:■ Laatste dag: Stedelijk Museum: Yayoi Kusama
@@ -125,7 +125,7 @@ URL:https://stedelijk.nl/en/exhibitions/yayoi-kusama-en
 END:VEVENT
 BEGIN:VEVENT
 UID:cb150dbbccf23386-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:▶ Start: Foam: Nadav Kander – The Edge of Things
@@ -139,7 +139,7 @@ URL:https://www.foam.org/press/nadav-kander-the-edge-of-things
 END:VEVENT
 BEGIN:VEVENT
 UID:cb150dbbccf23386-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:■ Laatste dag: Foam: Nadav Kander – The Edge of Things
@@ -153,7 +153,7 @@ URL:https://www.foam.org/press/nadav-kander-the-edge-of-things
 END:VEVENT
 BEGIN:VEVENT
 UID:cf68ae053974c34c-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:▶ Start: Eye Filmmuseum: Ulrich Seidl – Über das Leben\, die 
@@ -168,7 +168,7 @@ URL:https://www.eyefilm.nl/nl/tentoonstellingen
 END:VEVENT
 BEGIN:VEVENT
 UID:cf68ae053974c34c-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:■ Laatste dag: Eye Filmmuseum: Ulrich Seidl – Über das Leben\
@@ -183,7 +183,7 @@ URL:https://www.eyefilm.nl/nl/tentoonstellingen
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5b9acb1ab0333a-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:▶ Start: Van Gogh Museum: Yoshitoshi. Meester van de maan
@@ -199,7 +199,7 @@ URL:https://www.vangoghmuseum.nl/en/about/news-and-press/news/20260827-yos
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5b9acb1ab0333a-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:■ Laatste dag: Van Gogh Museum: Yoshitoshi. Meester van de maan
@@ -215,7 +215,7 @@ URL:https://www.vangoghmuseum.nl/en/about/news-and-press/news/20260827-yos
 END:VEVENT
 BEGIN:VEVENT
 UID:11bc14b206f91c1d-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:▶ Start: H'ART Museum: Chez Matisse – meesterwerken uit het Ce
@@ -230,7 +230,7 @@ URL:https://www.hartmuseum.nl/en/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:11bc14b206f91c1d-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:■ Laatste dag: H'ART Museum: Chez Matisse – meesterwerken uit 
@@ -245,7 +245,7 @@ URL:https://www.hartmuseum.nl/en/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:8eb611a19d3e1804-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:▶ Start: Rijksmuseum: Willem de Kooning at Work
@@ -261,7 +261,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/programme/story/pro
 END:VEVENT
 BEGIN:VEVENT
 UID:8eb611a19d3e1804-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:■ Laatste dag: Rijksmuseum: Willem de Kooning at Work
@@ -277,7 +277,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/programme/story/pro
 END:VEVENT
 BEGIN:VEVENT
 UID:a1b680dd1a58901d-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:▶ Start: Stedelijk Museum: Adam Pendleton – Some Wild Kind of 
@@ -294,7 +294,7 @@ URL:https://www.wallpaper.com/art/exhibitions-shows/adam-pendleton-intervi
 END:VEVENT
 BEGIN:VEVENT
 UID:a1b680dd1a58901d-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:■ Laatste dag: Stedelijk Museum: Adam Pendleton – Some Wild Ki
@@ -311,7 +311,7 @@ URL:https://www.wallpaper.com/art/exhibitions-shows/adam-pendleton-intervi
 END:VEVENT
 BEGIN:VEVENT
 UID:05bb86258ef23add-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:▶ Start: Van Gogh Museum: Whistler. Dandy en dwarsdenker
@@ -325,7 +325,7 @@ URL:https://www.webwire.com/ViewPressRel.asp?aId=359552
 END:VEVENT
 BEGIN:VEVENT
 UID:05bb86258ef23add-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:■ Laatste dag: Van Gogh Museum: Whistler. Dandy en dwarsdenker
@@ -339,7 +339,7 @@ URL:https://www.webwire.com/ViewPressRel.asp?aId=359552
 END:VEVENT
 BEGIN:VEVENT
 UID:3647c548e7c8d839@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261109
 SUMMARY:PAN Amsterdam 2026
@@ -354,7 +354,7 @@ URL:https://www.pan.nl/media/panmedia/pressrelease/SavetheDatevoorPANAmste
 END:VEVENT
 BEGIN:VEVENT
 UID:7cf4b1144117d000@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Museumnacht Amsterdam (N8) 2026
@@ -367,7 +367,7 @@ URL:https://museumnacht.amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:ede21e3df956d7f2@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261123
 SUMMARY:Amsterdam Art Week 2026
@@ -383,7 +383,7 @@ URL:https://www.dagjeweg.nl/activiteit/37942075/Amsterdam-Art-Week-keert-t
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b463b09d29ef20-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:▶ Start: Amsterdam Light Festival 2026-2027
@@ -397,7 +397,7 @@ URL:https://blog.wego.com/amsterdam-light-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b463b09d29ef20-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:■ Laatste dag: Amsterdam Light Festival 2026-2027
@@ -411,7 +411,7 @@ URL:https://blog.wego.com/amsterdam-light-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:3880b2e1030af8c4-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:▶ Start: Foam: Yorgos Lanthimos – Photographs
@@ -425,7 +425,7 @@ URL:https://www.foam.org/nl/events/yorgos-lanthimos-photographs
 END:VEVENT
 BEGIN:VEVENT
 UID:3880b2e1030af8c4-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:■ Laatste dag: Foam: Yorgos Lanthimos – Photographs
@@ -439,7 +439,7 @@ URL:https://www.foam.org/nl/events/yorgos-lanthimos-photographs
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f3bdb8fbb2f316-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:▶ Start: Rijksmuseum: Drawing!
@@ -455,7 +455,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/programme/story/pro
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f3bdb8fbb2f316-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:■ Laatste dag: Rijksmuseum: Drawing!
@@ -471,7 +471,7 @@ URL:https://www.rijksmuseum.nl/en/press/press-releases/programme/story/pro
 END:VEVENT
 BEGIN:VEVENT
 UID:f90a1201f1ba69ee-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:▶ Start: Van Gogh Museum: Eva Gonzalès
@@ -485,7 +485,7 @@ URL:https://www.webwire.com/ViewPressRel.asp?aId=359552
 END:VEVENT
 BEGIN:VEVENT
 UID:f90a1201f1ba69ee-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:■ Laatste dag: Van Gogh Museum: Eva Gonzalès
@@ -498,8 +498,36 @@ TRANSP:TRANSPARENT
 URL:https://www.webwire.com/ViewPressRel.asp?aId=359552
 END:VEVENT
 BEGIN:VEVENT
+UID:de893c4b39c8ee74-start@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:▶ Start: Eye Filmmuseum: Viva Varda!
+DESCRIPTION:Grote tentoonstelling over filmmaker\, fotograaf en kunstenaar
+  Agnès Varda\, de oudste Oscar-genomineerde ooit.\nLooptijd: 20 feb 2027 
+ t/m 22 aug 2027.\nhttps://www.eyefilm.nl/en/exhibitions/expected
+LOCATION:Eye Filmmuseum\, Amsterdam
+CATEGORIES:Museumexposities,Film
+TRANSP:TRANSPARENT
+URL:https://www.eyefilm.nl/en/exhibitions/expected
+END:VEVENT
+BEGIN:VEVENT
+UID:de893c4b39c8ee74-eind@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:■ Laatste dag: Eye Filmmuseum: Viva Varda!
+DESCRIPTION:Grote tentoonstelling over filmmaker\, fotograaf en kunstenaar
+  Agnès Varda\, de oudste Oscar-genomineerde ooit.\nLooptijd: 20 feb 2027 
+ t/m 22 aug 2027.\nhttps://www.eyefilm.nl/en/exhibitions/expected
+LOCATION:Eye Filmmuseum\, Amsterdam
+CATEGORIES:Museumexposities,Film
+TRANSP:TRANSPARENT
+URL:https://www.eyefilm.nl/en/exhibitions/expected
+END:VEVENT
+BEGIN:VEVENT
 UID:3bf01be58a5110dd-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:▶ Start: Stedelijk Museum: Luc Tuymans – Silent Music
@@ -513,7 +541,7 @@ URL:https://www.davidzwirner.com/news/2026/luc-tuymans-silent-music
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf01be58a5110dd-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:■ Laatste dag: Stedelijk Museum: Luc Tuymans – Silent Music
@@ -527,7 +555,7 @@ URL:https://www.davidzwirner.com/news/2026/luc-tuymans-silent-music
 END:VEVENT
 BEGIN:VEVENT
 UID:df0a6dfc04eab759-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:▶ Start: H'ART Museum: Feminine Power (met British Museum) (datu
@@ -545,7 +573,7 @@ URL:https://www.hermitage.nl/documents/305/NL_Persbericht___Programma_HART
 END:VEVENT
 BEGIN:VEVENT
 UID:df0a6dfc04eab759-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:■ Laatste dag: H'ART Museum: Feminine Power (met British Museum)
@@ -563,7 +591,7 @@ URL:https://www.hermitage.nl/documents/305/NL_Persbericht___Programma_HART
 END:VEVENT
 BEGIN:VEVENT
 UID:9d77eef93a3f8982-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:▶ Start: Stedelijk Museum: Ibrahim Mahama – Zilijifa
@@ -578,7 +606,7 @@ URL:https://artotel.com/en/newsfeed/amsterdam-2026-a-curated-art-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d77eef93a3f8982-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:■ Laatste dag: Stedelijk Museum: Ibrahim Mahama – Zilijifa
@@ -593,15 +621,15 @@ URL:https://artotel.com/en/newsfeed/amsterdam-2026-a-curated-art-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:94c5dea9c5be1636-start@cultuurkalender
-DTSTAMP:20261113T064853Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
 SUMMARY:▶ Start: De Nieuwe Kerk: World Press Photo Exhibition 2027 (datu
  m o.v.)
 DESCRIPTION:Jaarlijkse tentoonstelling met de winnende persfoto's van Worl
  d Press Photo (datum geschat op basis van eerdere jaren).\nLet op: datum i
  s een inschatting op basis van eerdere edities en nog niet bevestigd.\nLoo
- ptijd: 23 apr 2027 t/m 24 okt 2027.\nhttps://www.nieuwekerk.nl/tentoonstel
+ ptijd: 24 apr 2027 t/m 24 okt 2027.\nhttps://www.nieuwekerk.nl/tentoonstel
  lingen/
 LOCATION:De Nieuwe Kerk\, Amsterdam
 CATEGORIES:Museumexposities
@@ -610,7 +638,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:94c5dea9c5be1636-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:■ Laatste dag: De Nieuwe Kerk: World Press Photo Exhibition 2027
@@ -618,7 +646,7 @@ SUMMARY:■ Laatste dag: De Nieuwe Kerk: World Press Photo Exhibition 2027
 DESCRIPTION:Jaarlijkse tentoonstelling met de winnende persfoto's van Worl
  d Press Photo (datum geschat op basis van eerdere jaren).\nLet op: datum i
  s een inschatting op basis van eerdere edities en nog niet bevestigd.\nLoo
- ptijd: 23 apr 2027 t/m 24 okt 2027.\nhttps://www.nieuwekerk.nl/tentoonstel
+ ptijd: 24 apr 2027 t/m 24 okt 2027.\nhttps://www.nieuwekerk.nl/tentoonstel
  lingen/
 LOCATION:De Nieuwe Kerk\, Amsterdam
 CATEGORIES:Museumexposities
@@ -627,7 +655,7 @@ URL:https://www.nieuwekerk.nl/tentoonstellingen/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a6dd8a0a00f99cb-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:▶ Start: Stedelijk Museum: Becoming Marc Chagall
@@ -642,7 +670,7 @@ URL:https://www.stedelijk.nl/en/news/Annual%20Program%202026-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6a6dd8a0a00f99cb-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:■ Laatste dag: Stedelijk Museum: Becoming Marc Chagall
@@ -657,7 +685,7 @@ URL:https://www.stedelijk.nl/en/news/Annual%20Program%202026-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:af93c351bfd4689c-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:▶ Start: Stedelijk Museum: Cao Fei (datum o.v.)
@@ -673,7 +701,7 @@ URL:https://www.stedelijk.nl/en/news/Annual%20Program%202026-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:af93c351bfd4689c-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20280116
 DTEND;VALUE=DATE:20280117
 SUMMARY:■ Laatste dag: Stedelijk Museum: Cao Fei (datum o.v.)
@@ -689,7 +717,7 @@ URL:https://www.stedelijk.nl/en/news/Annual%20Program%202026-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:060c55a6de4dffbf-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:▶ Start: H'ART Museum: Surrealisme (met Centre Pompidou) (datum 
@@ -708,7 +736,7 @@ URL:https://www.hermitage.nl/documents/305/NL_Persbericht___Programma_HART
 END:VEVENT
 BEGIN:VEVENT
 UID:060c55a6de4dffbf-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20280227
 DTEND;VALUE=DATE:20280228
 SUMMARY:■ Laatste dag: H'ART Museum: Surrealisme (met Centre Pompidou) (
@@ -726,38 +754,36 @@ URL:https://www.hermitage.nl/documents/305/NL_Persbericht___Programma_HART
  _Museum_2024__2028_bekend_def.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:e878a2d30518a4da@cultuurkalender
-DTSTAMP:20261113T064853Z
-DTSTART;VALUE=DATE:20271106
-DTEND;VALUE=DATE:20271107
-SUMMARY:Museumnacht Amsterdam (N8) 2027 (datum o.v.)
-DESCRIPTION:Jaarlijkse Amsterdamse museumnacht op de eerste zaterdag van n
- ovember\, met tientallen musea 's avonds open.\nLet op: datum is een insch
- atting op basis van eerdere edities en nog niet bevestigd.\nhttps://www.n8
- .nl
-LOCATION:Diverse musea\, Amsterdam
-CATEGORIES:Festivals,Museumexposities
-TRANSP:TRANSPARENT
-URL:https://www.n8.nl
-END:VEVENT
-BEGIN:VEVENT
 UID:b17e8075d92c5247@cultuurkalender
-DTSTAMP:20261113T064853Z
-DTSTART;VALUE=DATE:20271107
-DTEND;VALUE=DATE:20271115
-SUMMARY:PAN Amsterdam 2027 (datum o.v.)
-DESCRIPTION:Kunst-\, antiek- en designbeurs in de RAI\; datum geschat naar
-  het patroon van 2026 (eerste week van november)\, nog niet bevestigd.\nLe
- t op: datum is een inschatting op basis van eerdere edities en nog niet be
- vestigd.\nLooptijd: 7 nov 2027 t/m 14 nov 2027.\nhttps://www.pan.nl
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271108
+SUMMARY:PAN Amsterdam 2027
+DESCRIPTION:Kunst-\, antiek- en designbeurs in de RAI.\nLooptijd: 31 okt 2
+ 027 t/m 7 nov 2027.\nhttps://www.pan.nl/en/visit
 LOCATION:RAI Amsterdam\, Amsterdam
 CATEGORIES:Festivals,Museumexposities
 TRANSP:TRANSPARENT
-URL:https://www.pan.nl
+URL:https://www.pan.nl/en/visit
+END:VEVENT
+BEGIN:VEVENT
+UID:e878a2d30518a4da@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Museumnacht Amsterdam (N8) 2027
+DESCRIPTION:Jaarlijkse Amsterdamse museumnacht op de eerste zaterdag van n
+ ovember\, met tientallen musea 's avonds open.\nhttps://www.iamsterdam.com
+ /en/whats-on/calendar/festivals/events/museumnacht-amsterdam
+LOCATION:Diverse musea\, Amsterdam
+CATEGORIES:Festivals,Museumexposities
+TRANSP:TRANSPARENT
+URL:https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/museu
+ mnacht-amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:04e7a9e2de91f5e6@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271122
 SUMMARY:Amsterdam Art Week 2027 (datum o.v.)
@@ -772,7 +798,7 @@ URL:https://amsterdamart.com
 END:VEVENT
 BEGIN:VEVENT
 UID:05a3577dfdf904d4-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:▶ Start: Amsterdam Light Festival 2027-2028 (datum o.v.)
@@ -787,7 +813,7 @@ URL:https://amsterdamlightfestival.com
 END:VEVENT
 BEGIN:VEVENT
 UID:05a3577dfdf904d4-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20280116
 DTEND;VALUE=DATE:20280117
 SUMMARY:■ Laatste dag: Amsterdam Light Festival 2027-2028 (datum o.v.)

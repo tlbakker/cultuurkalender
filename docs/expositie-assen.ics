@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:72d9316627350b17-start@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:▶ Start: Drents Museum: Angkor: het mysterie van Cambodja
@@ -24,7 +24,7 @@ URL:https://drentsmuseum.nl/tentoonstellingen/angkor-het-mysterie-van-camb
 END:VEVENT
 BEGIN:VEVENT
 UID:72d9316627350b17-eind@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:■ Laatste dag: Drents Museum: Angkor: het mysterie van Cambodja
@@ -36,5 +36,33 @@ CATEGORIES:Museumexposities
 TRANSP:TRANSPARENT
 URL:https://drentsmuseum.nl/tentoonstellingen/angkor-het-mysterie-van-camb
  odja
+END:VEVENT
+BEGIN:VEVENT
+UID:ca318fd8cc9aa174-start@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:▶ Start: Drents Museum: Jan van der Kooi – retrospectief
+DESCRIPTION:Overzichtstentoonstelling van de Friese realistische schilder 
+ Jan van der Kooi.\nLooptijd: 28 nov 2026 t/m 4 apr 2027.\nhttps://drentsmu
+ seum.nl
+LOCATION:Drents Museum\, Assen
+CATEGORIES:Museumexposities
+TRANSP:TRANSPARENT
+URL:https://drentsmuseum.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:ca318fd8cc9aa174-eind@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:■ Laatste dag: Drents Museum: Jan van der Kooi – retrospectief
+DESCRIPTION:Overzichtstentoonstelling van de Friese realistische schilder 
+ Jan van der Kooi.\nLooptijd: 28 nov 2026 t/m 4 apr 2027.\nhttps://drentsmu
+ seum.nl
+LOCATION:Drents Museum\, Assen
+CATEGORIES:Museumexposities
+TRANSP:TRANSPARENT
+URL:https://drentsmuseum.nl
 END:VEVENT
 END:VCALENDAR

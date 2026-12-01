@@ -445,19 +445,6 @@
   "confidence": "confirmed"
  },
  {
-  "title": "De Kopenhagen Trilogie – ITA",
-  "start": "2026-10-18",
-  "end": "2026-12-21",
-  "genres": [
-   "theater"
-  ],
-  "city": "Amsterdam",
-  "venue": "Stadsschouwburg Amsterdam (ITA), Grote Zaal",
-  "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
-  "description": "Eline Arbo bewerkt Tove Ditlevsens Kopenhagen-trilogie; première 20 oktober 2026.",
-  "confidence": "confirmed"
- },
- {
   "title": "Amsterdam Dance Event 2026",
   "start": "2026-10-21",
   "end": "2026-10-25",
@@ -867,6 +854,19 @@
   "confidence": "confirmed"
  },
  {
+  "title": "Drents Museum: Jan van der Kooi – retrospectief",
+  "start": "2026-11-28",
+  "end": "2027-04-04",
+  "genres": [
+   "expositie"
+  ],
+  "city": "Assen",
+  "venue": "Drents Museum",
+  "url": "https://drentsmuseum.nl",
+  "description": "Overzichtstentoonstelling van de Friese realistische schilder Jan van der Kooi.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Popronde Eindfeest 2026",
   "start": "2026-11-28",
   "end": "2026-11-28",
@@ -948,6 +948,19 @@
   "confidence": "confirmed"
  },
  {
+  "title": "De Kopenhagen Trilogie – ITA",
+  "start": "2026-12-08",
+  "end": "2027-01-06",
+  "genres": [
+   "theater"
+  ],
+  "city": "Amsterdam",
+  "venue": "Stadsschouwburg Amsterdam (ITA), Grote Zaal",
+  "url": "https://ita.nl/en/shows/the-copenhagen-trilogy/4029266/",
+  "description": "Eline Arbo bewerkt Tove Ditlevsens Kopenhagen-trilogie; première 20 oktober 2026.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Cinderella – Het Nationale Ballet",
   "start": "2026-12-09",
   "end": "2027-01-02",
@@ -1012,6 +1025,20 @@
   "venue": "Het Concertgebouw",
   "url": "https://cms.orkest.nl/media/documents/ONLINE_4920_NPO_brochure_26-27_compleet_spreads_2.pdf",
   "description": "Het jaarlijkse Feestconcert van het Nederlands Philharmonisch Orkest op 19 en 21 december met een verrassingsprogramma.",
+  "confidence": "confirmed"
+ },
+ {
+  "title": "Michelle David & The True-Tones Festival – Paradiso",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "genres": [
+   "pop",
+   "festival"
+  ],
+  "city": "Amsterdam",
+  "venue": "Paradiso",
+  "url": "https://www.paradiso.nl/en/program/michelle-david-the-true-tones-festival/2887286",
+  "description": "Tweede editie van het soul- en gospelfestival in Paradiso met Michelle David & The True-Tones, Ruben Hein, Marlon Pichel en DJ Taco Fett.",
   "confidence": "confirmed"
  },
  {
@@ -1159,6 +1186,20 @@
   "venue": "Tournee (première Enschede)",
   "url": "https://www.reisopera.nl",
   "description": "Reisopera-productie van Assepoester op tournee door Nederland.",
+  "confidence": "confirmed"
+ },
+ {
+  "title": "Brandhaarden 2027 – ITA",
+  "start": "2027-01-23",
+  "end": "2027-02-06",
+  "genres": [
+   "theater",
+   "festival"
+  ],
+  "city": "Amsterdam",
+  "venue": "Stadsschouwburg Amsterdam (ITA)",
+  "url": "https://ita.nl/en/",
+  "description": "Jaarlijks festival in de Stadsschouwburg met spraakmakende internationale theatervoorstellingen.",
   "confidence": "confirmed"
  },
  {
@@ -1374,6 +1415,20 @@
   "confidence": "confirmed"
  },
  {
+  "title": "Footprints Festival 2027 – TivoliVredenburg",
+  "start": "2027-02-13",
+  "end": "2027-02-13",
+  "genres": [
+   "pop",
+   "festival"
+  ],
+  "city": "Utrecht",
+  "venue": "TivoliVredenburg",
+  "url": "https://www.festivalinfo.nl/festival/37265/Footprints-Festival/2027/",
+  "description": "Indoorfestival voor wereldwijde psychedelische funk, Afro-electronica en cumbia, met onder meer Los Bitchos, Fauna en Bruno Berle.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Prey – Het Nationale Ballet (nieuwe productie)",
   "start": "2027-02-13",
   "end": "2027-03-02",
@@ -1384,6 +1439,20 @@
   "venue": "Nationale Opera & Ballet",
   "url": "https://www.operaballet.nl/en/program/season-26-27/ballet",
   "description": "Nieuwe avondvullende balletproductie van Jessica Wright en Morgann Runacre-Temple.",
+  "confidence": "confirmed"
+ },
+ {
+  "title": "Eye Filmmuseum: Viva Varda!",
+  "start": "2027-02-20",
+  "end": "2027-08-22",
+  "genres": [
+   "expositie",
+   "film"
+  ],
+  "city": "Amsterdam",
+  "venue": "Eye Filmmuseum",
+  "url": "https://www.eyefilm.nl/en/exhibitions/expected",
+  "description": "Grote tentoonstelling over filmmaker, fotograaf en kunstenaar Agnès Varda, de oudste Oscar-genomineerde ooit.",
   "confidence": "confirmed"
  },
  {
@@ -1745,9 +1814,9 @@
   ],
   "city": "Rotterdam",
   "venue": "Rotterdam Ahoy",
-  "url": "https://www.cantonfair.net/updated-information/unseen-amsterdam-2027-march-amsterdam-will-be-from-2027-03-18",
+  "url": "https://www.artrotterdam.com/2026/06/19/art-rotterdam-unseen-photo-appoints-two-head-curators/",
   "description": "Fotografiebeurs Unseen, sinds 2026 in maart naast Art Rotterdam in Ahoy; data nog niet officieel bevestigd.",
-  "confidence": "estimated"
+  "confidence": "confirmed"
  },
  {
   "title": "Art Rotterdam 2027",
@@ -1978,6 +2047,20 @@
   "confidence": "confirmed"
  },
  {
+  "title": "Amsterdam Calling 2027 – Melkweg",
+  "start": "2027-04-02",
+  "end": "2027-04-02",
+  "genres": [
+   "pop",
+   "festival"
+  ],
+  "city": "Amsterdam",
+  "venue": "Melkweg",
+  "url": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/amsterdam-calling-2027",
+  "description": "Songfestivalfeest in de Melkweg waar diverse Eurovisie-artiesten hun eigen hits en songfestivalklassiekers zingen.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Big Pharma – Het Nationale Theater",
   "start": "2027-04-03",
   "end": "2027-06-03",
@@ -2099,20 +2182,6 @@
   "confidence": "confirmed"
  },
  {
-  "title": "Sencity Festival 2027",
-  "start": "2027-04-10",
-  "end": "2027-04-10",
-  "genres": [
-   "festival",
-   "pop"
-  ],
-  "city": "Utrecht",
-  "venue": "TivoliVredenburg",
-  "url": "https://www.festivalinfo.nl/festival/36448/Sencity-Festival/2027/",
-  "description": "Multizintuiglijk muziekfestival voor doven, slechthorenden en horenden in de Pandora, verplaatst van 10 naar 24 april.",
-  "confidence": "estimated"
- },
- {
   "title": "Iolanta – De Nationale Opera",
   "start": "2027-04-16",
   "end": "2027-05-02",
@@ -2153,7 +2222,7 @@
  },
  {
   "title": "De Nieuwe Kerk: World Press Photo Exhibition 2027",
-  "start": "2027-04-23",
+  "start": "2027-04-24",
   "end": "2027-10-24",
   "genres": [
    "expositie"
@@ -2163,6 +2232,20 @@
   "url": "https://www.nieuwekerk.nl/tentoonstellingen/",
   "description": "Jaarlijkse tentoonstelling met de winnende persfoto's van World Press Photo (datum geschat op basis van eerdere jaren).",
   "confidence": "estimated"
+ },
+ {
+  "title": "Sencity Festival 2027",
+  "start": "2027-04-24",
+  "end": "2027-04-24",
+  "genres": [
+   "festival",
+   "pop"
+  ],
+  "city": "Utrecht",
+  "venue": "TivoliVredenburg",
+  "url": "https://sencity.nl/",
+  "description": "Multizintuiglijk muziekfestival voor doven, slechthorenden en horenden in de Pandora, verplaatst van 10 naar 24 april.",
+  "confidence": "confirmed"
  },
  {
   "title": "Koningsdag 2027",
@@ -3073,6 +3156,19 @@
   "confidence": "confirmed"
  },
  {
+  "title": "Museum Voorlinden: Nicolas Party",
+  "start": "2027-09-25",
+  "end": "2028-03-12",
+  "genres": [
+   "expositie"
+  ],
+  "city": "Wassenaar",
+  "venue": "Museum Voorlinden",
+  "url": "https://www.voorlinden.nl/visit/exhibitions/?lang=en",
+  "description": "Nicolas Party verandert het museum in een meeslepende wereld van landschappen, portretten, stillevens en muurschilderingen.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Camera Japan Amsterdam 2027",
   "start": "2027-09-30",
   "end": "2027-10-03",
@@ -3113,6 +3209,20 @@
   "url": "https://www.kidsproof.nl/amsterdam/uitje/cinekid-festival-herfstvakantie/",
   "description": "Jeugdfilm- en mediafestival in de herfstvakantie; datum geschat.",
   "confidence": "estimated"
+ },
+ {
+  "title": "Ramblin' Roots 2027 – TivoliVredenburg",
+  "start": "2027-10-16",
+  "end": "2027-10-16",
+  "genres": [
+   "pop",
+   "festival"
+  ],
+  "city": "Utrecht",
+  "venue": "TivoliVredenburg",
+  "url": "https://www.festivalinfo.nl/festival/37480/Ramblin-Roots/2027/",
+  "description": "Eendaags americana- en rootsfestival in alle zalen van TivoliVredenburg; line-up nog niet bekend.",
+  "confidence": "confirmed"
  },
  {
   "title": "Amsterdam Dance Event 2027",
@@ -3171,6 +3281,20 @@
   "confidence": "estimated"
  },
  {
+  "title": "PAN Amsterdam 2027",
+  "start": "2027-10-31",
+  "end": "2027-11-07",
+  "genres": [
+   "festival",
+   "expositie"
+  ],
+  "city": "Amsterdam",
+  "venue": "RAI Amsterdam",
+  "url": "https://www.pan.nl/en/visit",
+  "description": "Kunst-, antiek- en designbeurs in de RAI.",
+  "confidence": "confirmed"
+ },
+ {
   "title": "Museumnacht Amsterdam (N8) 2027",
   "start": "2027-11-06",
   "end": "2027-11-06",
@@ -3180,23 +3304,9 @@
   ],
   "city": "Amsterdam",
   "venue": "Diverse musea",
-  "url": "https://www.n8.nl",
+  "url": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/museumnacht-amsterdam",
   "description": "Jaarlijkse Amsterdamse museumnacht op de eerste zaterdag van november, met tientallen musea 's avonds open.",
-  "confidence": "estimated"
- },
- {
-  "title": "PAN Amsterdam 2027",
-  "start": "2027-11-07",
-  "end": "2027-11-14",
-  "genres": [
-   "festival",
-   "expositie"
-  ],
-  "city": "Amsterdam",
-  "venue": "RAI Amsterdam",
-  "url": "https://www.pan.nl",
-  "description": "Kunst-, antiek- en designbeurs in de RAI; datum geschat naar het patroon van 2026 (eerste week van november), nog niet bevestigd.",
-  "confidence": "estimated"
+  "confidence": "confirmed"
  },
  {
   "title": "IDFA 2027",
@@ -3222,9 +3332,9 @@
   ],
   "city": "Utrecht",
   "venue": "TivoliVredenburg e.a.",
-  "url": "https://leguesswho.com",
-  "description": "Avontuurlijk muziekfestival met gastcuratoren in TivoliVredenburg en tal van Utrechtse podia; data geschat naar patroon.",
-  "confidence": "estimated"
+  "url": "https://leguesswho.com/about/faq",
+  "description": "Avontuurlijk muziekfestival met gastcuratoren in TivoliVredenburg en tal van Utrechtse podia.",
+  "confidence": "confirmed"
  },
  {
   "title": "Amsterdam Art Week 2027",
@@ -3266,6 +3376,32 @@
   "venue": "Grachten centrum",
   "url": "https://amsterdamlightfestival.com",
   "description": "Lichtkunstwerken van internationale kunstenaars langs de Amsterdamse grachten; data geschat naar patroon (16e editie).",
+  "confidence": "estimated"
+ },
+ {
+  "title": "41e Wereldkerstcircus – Koninklijk Theater Carré",
+  "start": "2027-12-15",
+  "end": "2028-01-02",
+  "genres": [
+   "theater"
+  ],
+  "city": "Amsterdam",
+  "venue": "Koninklijk Theater Carré",
+  "url": "",
+  "description": "Het traditionele Wereldkerstcircus met internationale circusacts in Carré; data geschat op basis van eerdere edities.",
+  "confidence": "estimated"
+ },
+ {
+  "title": "Kerstmatinee Concertgebouworkest 2027",
+  "start": "2027-12-25",
+  "end": "2027-12-25",
+  "genres": [
+   "klassiek"
+  ],
+  "city": "Amsterdam",
+  "venue": "Het Concertgebouw",
+  "url": "",
+  "description": "De jaarlijkse Kerstmatinee van het Concertgebouworkest op eerste kerstdag, live uitgezonden; programma nog niet bekend.",
   "confidence": "estimated"
  }
 ]

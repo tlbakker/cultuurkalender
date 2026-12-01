@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:210b47e38312ff06@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Ramblin' Roots 2026
@@ -23,7 +23,7 @@ URL:https://www.festivalinfo.nl/festival/35620/Ramblin-Roots/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:16702e84896bff76@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261109
 SUMMARY:Le Guess Who? 2026
@@ -37,7 +37,7 @@ URL:https://www.festivalinfo.nl/festival/35545/Le-Guess-Who-/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:06b8390b03089f7c@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Pygmalion & Raphaël Pichon – Buxtehude: Membra Jesu Nostri
@@ -50,7 +50,7 @@ URL:https://ensemblepygmalion.com/en/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:88ff336ae46cdcef@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Nacht van de Viool 2027
@@ -64,7 +64,7 @@ URL:https://www.festivalinfo.nl/festival/36499/Nacht-van-de-Viool/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:d99d86c9dbdf44b5@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:D.U.R.F. 2027
@@ -78,7 +78,7 @@ URL:https://www.tivolivredenburg.nl/agenda/22065781/d-u-r-f-30-01-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:5b50fdbd2f2ddb9f@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:MidWinter Prog Festival 2027
@@ -93,7 +93,7 @@ URL:https://www.tivolivredenburg.nl/agenda/24238612/midwinter-prog-festiva
 END:VEVENT
 BEGIN:VEVENT
 UID:d579e09b2364baa3@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Der Ring ohne Worte – Nederlands Philharmonisch Orkest & Lorenzo
@@ -109,8 +109,22 @@ URL:https://cms.orkest.nl/media/documents/ONLINE_4920_NPO_brochure_26-27_c
  ompleet_spreads_2.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:2630f53ad4b1b239@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Footprints Festival 2027 – TivoliVredenburg
+DESCRIPTION:Indoorfestival voor wereldwijde psychedelische funk\, Afro-ele
+ ctronica en cumbia\, met onder meer Los Bitchos\, Fauna en Bruno Berle.\nh
+ ttps://www.festivalinfo.nl/festival/37265/Footprints-Festival/2027/
+LOCATION:TivoliVredenburg\, Utrecht
+CATEGORIES:Popmuziek,Festivals
+TRANSP:TRANSPARENT
+URL:https://www.festivalinfo.nl/festival/37265/Footprints-Festival/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:fcae22dd84cce3e4@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kaboom Animation Festival 2027
@@ -127,7 +141,7 @@ URL:https://www.zippyframes.com/festivals/next-festivals/kaboom-animation-
 END:VEVENT
 BEGIN:VEVENT
 UID:3d6b303c92ecc43c@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Transition Festival 2027
@@ -142,7 +156,7 @@ URL:https://www.tivolivredenburg.nl/agenda/72591723/transition-festival-20
 END:VEVENT
 BEGIN:VEVENT
 UID:6d00093a7f89be9a@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Utrecht Blues Festival 2027
@@ -157,22 +171,21 @@ URL:https://www.tivolivredenburg.nl/agenda/16670607/utrecht-blues-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:fed4710657faeeb2@cultuurkalender
-DTSTAMP:20261113T064853Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
-SUMMARY:Sencity Festival 2027 (datum o.v.)
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Sencity Festival 2027
 DESCRIPTION:Multizintuiglijk muziekfestival voor doven\, slechthorenden en
-  horenden in de Pandora\, verplaatst van 10 naar 24 april.\nLet op: datum 
- is een inschatting op basis van eerdere edities en nog niet bevestigd.\nht
- tps://www.festivalinfo.nl/festival/36448/Sencity-Festival/2027/
+  horenden in de Pandora\, verplaatst van 10 naar 24 april.\nhttps://sencit
+ y.nl/
 LOCATION:TivoliVredenburg\, Utrecht
 CATEGORIES:Festivals,Popmuziek
 TRANSP:TRANSPARENT
-URL:https://www.festivalinfo.nl/festival/36448/Sencity-Festival/2027/
+URL:https://sencity.nl/
 END:VEVENT
 BEGIN:VEVENT
 UID:80ed83bc36b1454d@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Bevrijdingsfestivals 2027
@@ -185,7 +198,7 @@ URL:https://www.4en5mei.nl
 END:VEVENT
 BEGIN:VEVENT
 UID:2b2bb7ff9945cc79@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270523
 SUMMARY:SPRING Performing Arts Festival 2027
@@ -201,7 +214,7 @@ URL:https://springutrecht.nl/en/press-release-spring-performing-arts-festi
 END:VEVENT
 BEGIN:VEVENT
 UID:f5957adc1157c097@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270906
 SUMMARY:Festival Oude Muziek Utrecht 2027 – Humanisten
@@ -215,7 +228,7 @@ URL:https://oudemuziek.nl/en/festival/future/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b65754572e62879@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20271002
 SUMMARY:Nederlands Film Festival 2027
@@ -228,18 +241,31 @@ TRANSP:TRANSPARENT
 URL:https://www.filmfestival.nl/
 END:VEVENT
 BEGIN:VEVENT
+UID:f9a271f3cb13858d@cultuurkalender
+DTSTAMP:20261201T075557Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Ramblin' Roots 2027 – TivoliVredenburg
+DESCRIPTION:Eendaags americana- en rootsfestival in alle zalen van TivoliV
+ redenburg\; line-up nog niet bekend.\nhttps://www.festivalinfo.nl/festival
+ /37480/Ramblin-Roots/2027/
+LOCATION:TivoliVredenburg\, Utrecht
+CATEGORIES:Popmuziek,Festivals
+TRANSP:TRANSPARENT
+URL:https://www.festivalinfo.nl/festival/37480/Ramblin-Roots/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:3b2010dc7a5aa225@cultuurkalender
-DTSTAMP:20261113T064853Z
+DTSTAMP:20261201T075557Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271115
-SUMMARY:Le Guess Who? 2027 (datum o.v.)
+SUMMARY:Le Guess Who? 2027
 DESCRIPTION:Avontuurlijk muziekfestival met gastcuratoren in TivoliVredenb
- urg en tal van Utrechtse podia\; data geschat naar patroon.\nLet op: datum
-  is een inschatting op basis van eerdere edities en nog niet bevestigd.\nL
- ooptijd: 11 nov 2027 t/m 14 nov 2027.\nhttps://leguesswho.com
+ urg en tal van Utrechtse podia.\nLooptijd: 11 nov 2027 t/m 14 nov 2027.\nh
+ ttps://leguesswho.com/about/faq
 LOCATION:TivoliVredenburg e.a.\, Utrecht
 CATEGORIES:Festivals,Popmuziek
 TRANSP:TRANSPARENT
-URL:https://leguesswho.com
+URL:https://leguesswho.com/about/faq
 END:VEVENT
 END:VCALENDAR
